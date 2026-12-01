@@ -13,7 +13,7 @@
 このアカウントでは、人に聞きにくい「ちょっと困った」を、明日すぐ使える一言にして毎日届けてます
 朝は豆知識、昼はみんなへの質問、夜はまとめ記事
 
-いま一番読まれてる、帰省前のチェックリストはこっち👇
+年末の帰省の前に見ておきたいチェックリストはこっち👇
 https://g-monotukun.github.io/parents-consultation/articles/homecoming-checklist.html
 
 フォローしておくと、帰省前にも役立つよ
