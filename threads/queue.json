@@ -741,6 +741,12 @@
     "thread_id": "18020904125733606",
     "replied_at": [
       "2026-10-31T07:35:35+0000"
+    ],
+    "reposted_at": [
+      "2026-12-01T04:41:38+0000"
+    ],
+    "reposted_ids": [
+      "18081984872433700"
     ]
   },
   {
@@ -1675,6 +1681,9 @@
     "reply_link": "https://g-monotukun.github.io/claude-affiliate/articles/how-to-choose-ai-tools.html",
     "reply_text": "AIツールの選び方と注意点はこっち",
     "posted_at": "2026-11-30T22:44:23+0000",
-    "thread_id": "18361734076282694"
+    "thread_id": "18361734076282694",
+    "replied_at": [
+      "2026-12-01T04:41:21+0000"
+    ]
   }
 ]
