@@ -844,6 +844,12 @@
     "thread_id": "18073595801767682",
     "replied_at": [
       "2026-11-01T06:08:46+0000"
+    ],
+    "reposted_at": [
+      "2026-12-02T04:42:01+0000"
+    ],
+    "reposted_ids": [
+      "17961643737281562"
     ]
   },
   {
@@ -1193,7 +1199,10 @@
     "reply_link": "https://g-monotukun.github.io/mens-care-lab/articles/clinic-vs-salon.html",
     "reply_text": "脱毛するならクリニックかサロンか、違いをまとめてます",
     "posted_at": "2026-12-01T23:41:21+0000",
-    "thread_id": "18140618905657555"
+    "thread_id": "18140618905657555",
+    "replied_at": [
+      "2026-12-02T04:41:47+0000"
+    ]
   },
   {
     "kind": "tip",
