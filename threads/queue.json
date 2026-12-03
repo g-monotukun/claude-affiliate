@@ -784,6 +784,12 @@
     "thread_id": "18115634231167552",
     "replied_at": [
       "2026-11-02T08:13:59+0000"
+    ],
+    "reposted_at": [
+      "2026-12-03T04:42:15+0000"
+    ],
+    "reposted_ids": [
+      "18109024967341209"
     ]
   },
   {
@@ -1218,7 +1224,10 @@
     "reply_link": "https://g-monotukun.github.io/mens-care-lab/articles/aga-online-basics.html",
     "reply_text": "AGAの相談先の選び方はここにまとめてます",
     "posted_at": "2026-12-02T23:41:59+0000",
-    "thread_id": "18105576920419016"
+    "thread_id": "18105576920419016",
+    "replied_at": [
+      "2026-12-03T04:42:01+0000"
+    ]
   },
   {
     "kind": "tip",
