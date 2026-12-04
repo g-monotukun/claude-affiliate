@@ -778,6 +778,12 @@
     "thread_id": "18161538520507774",
     "replied_at": [
       "2026-11-03T07:51:26+0000"
+    ],
+    "reposted_at": [
+      "2026-12-04T04:41:30+0000"
+    ],
+    "reposted_ids": [
+      "17957450976299009"
     ]
   },
   {
@@ -1487,7 +1493,10 @@
     "reply_link": "https://g-monotukun.github.io/mens-care-lab/articles/mens-skin-trouble.html",
     "reply_text": "ヒゲ剃り後の肌トラブルの対策はここにまとめてる",
     "posted_at": "2026-12-03T23:41:22+0000",
-    "thread_id": "18474476452139802"
+    "thread_id": "18474476452139802",
+    "replied_at": [
+      "2026-12-04T04:41:16+0000"
+    ]
   },
   {
     "kind": "tip",
