@@ -851,7 +851,8 @@
     "posted_at": "2026-11-04T04:42:27+0000",
     "thread_id": "18083110823342518",
     "replied_at": [
-      "2026-11-04T07:38:12+0000"
+      "2026-11-04T07:38:12+0000",
+      "2026-12-05T13:34:33+0000"
     ],
     "reposted_at": [
       "2026-12-05T04:24:55+0000"
@@ -1338,7 +1339,13 @@
     "link": "https://g-monotukun.github.io/claude-affiliate/articles/ai-presentation.html",
     "site": "仕事と副業のツール比較ラボ",
     "kind": "promo",
-    "reply_text": "テーマやExcelを入れるだけで、スライドのたたき台を作ってくれるツールをまとめてます"
+    "reply_text": "テーマやExcelを入れるだけで、スライドのたたき台を作ってくれるツールをまとめてます",
+    "posted_at": "2026-12-05T13:34:51+0000",
+    "thread_id": "17905018167608465",
+    "link_in_reply": true,
+    "replied_at": [
+      "2026-12-05T13:35:29+0000"
+    ]
   },
   {
     "kind": "tip",
