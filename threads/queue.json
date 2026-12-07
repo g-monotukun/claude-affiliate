@@ -1219,7 +1219,9 @@
     "theme": "ai",
     "text": "AIで何か作るなら、最初の目標は「小さく完成させる」でいいよ\n自分はClaude Codeでゲームを作ろうとして、理想を詰め込みすぎて途中でやめたことがある\n1画面だけでも動いたら、そこから足していけばいい",
     "reply_link": "https://g-monotukun.github.io/claude-affiliate/articles/build-site-with-claude-code.html",
-    "reply_text": "Claude Codeでサイト作ったときの流れはここにまとめてるよ"
+    "reply_text": "Claude Codeでサイト作ったときの流れはここにまとめてるよ",
+    "posted_at": "2026-12-07T23:20:00+0000",
+    "thread_id": "18125026007066718"
   },
   {
     "kind": "question",
