@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-07T13:42:12.834761+09:00",
+  "fetched_at": "2026-12-07T18:59:46.031949+09:00",
   "account": {
-    "followers_count": 8
+    "followers_count": 9
   },
   "posts": [
     {
@@ -530,7 +530,7 @@
       "kind": "promo",
       "theme": "parents",
       "text": "古いお守りとか人形とか、捨てるのが申し訳なくて押し入れにしまったままになってない",
-      "views": 11,
+      "views": 12,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -881,9 +881,9 @@
       "kind": "question",
       "theme": "mens",
       "text": "薄毛のこと、友達に指摘されたことがあります。",
-      "views": 0,
+      "views": 2,
       "likes": 0,
-      "replies": 0,
+      "replies": 1,
       "reposts": 0,
       "quotes": 0,
       "shares": 0
@@ -1206,7 +1206,7 @@
       "kind": "tip",
       "theme": "ai",
       "text": "会議の議事録、AIの文字起こしに任せるだけでかなり楽になるんだけど",
-      "views": 26,
+      "views": 28,
       "likes": 3,
       "replies": 3,
       "reposts": 0,
