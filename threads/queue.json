@@ -928,6 +928,12 @@
     "thread_id": "18108238928459802",
     "replied_at": [
       "2026-11-07T07:49:43+0000"
+    ],
+    "reposted_at": [
+      "2026-12-08T04:41:34+0000"
+    ],
+    "reposted_ids": [
+      "18100815440454286"
     ]
   },
   {
@@ -1221,7 +1227,10 @@
     "reply_link": "https://g-monotukun.github.io/claude-affiliate/articles/build-site-with-claude-code.html",
     "reply_text": "Claude Codeでサイト作ったときの流れはここにまとめてるよ",
     "posted_at": "2026-12-07T23:20:00+0000",
-    "thread_id": "18125026007066718"
+    "thread_id": "18125026007066718",
+    "replied_at": [
+      "2026-12-08T04:41:19+0000"
+    ]
   },
   {
     "kind": "question",
