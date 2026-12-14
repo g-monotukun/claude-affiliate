@@ -1597,7 +1597,9 @@
     "theme": "ai",
     "text": "AIに長い文章を書かせて、直すほうが大変だったことない？\n先に「見出しだけ出して」って頼んで、骨組みを直してから中身を書かせると、手戻りがほとんどなくなるよ",
     "reply_link": "https://g-monotukun.github.io/claude-affiliate/articles/ai-writing-tools.html",
-    "reply_text": "AIで記事を書くときの注意点はこっち"
+    "reply_text": "AIで記事を書くときの注意点はこっち",
+    "posted_at": "2026-12-14T23:41:04+0000",
+    "thread_id": "18447234799180201"
   },
   {
     "kind": "tip",
