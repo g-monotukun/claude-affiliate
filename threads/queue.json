@@ -1587,7 +1587,10 @@
     "reply_link": "https://g-monotukun.github.io/claude-affiliate/articles/how-to-choose-ai-tools.html",
     "reply_text": "AIツールを選ぶときに確認したいことはここにまとめてる",
     "posted_at": "2026-12-13T23:41:11+0000",
-    "thread_id": "18066533924800823"
+    "thread_id": "18066533924800823",
+    "replied_at": [
+      "2026-12-14T13:41:24+0000"
+    ]
   },
   {
     "kind": "tip",
@@ -1842,7 +1845,13 @@
     "link": "https://g-monotukun.github.io/mens-care-lab/articles/aga-clinic-compare.html",
     "site": "メンズケア相談室",
     "kind": "promo",
-    "reply_text": "診断や処方ができるクリニックと、ケア中心のサロンの違いを表にまとめてます"
+    "reply_text": "診断や処方ができるクリニックと、ケア中心のサロンの違いを表にまとめてます",
+    "posted_at": "2026-12-14T13:41:39+0000",
+    "thread_id": "18430336573156893",
+    "link_in_reply": true,
+    "replied_at": [
+      "2026-12-14T13:42:01+0000"
+    ]
   },
   {
     "text": "確定申告のソフト、freeeとマネーフォワードのどっちにするかで止まってない？\n簿記に自信がないなら質問に答えて進むタイプ、明細を取り込んでこまめに記帳したいならもう一方って感じで選ぶと迷わないよ\n確定申告の時期は混むから、年内に試しておくのがおすすめ",
