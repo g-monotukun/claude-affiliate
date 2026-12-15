@@ -1302,7 +1302,13 @@
     "theme": "mens",
     "text": "20代のころから薄毛が気になってて、外出るときは帽子ないと無理だった\n一番こたえたのは友達に言われたときかな、悪気ないのは分かってるんだけどね\n同じような経験ある人いる？",
     "posted_at": "2026-11-13T04:41:36+0000",
-    "thread_id": "17969396091217864"
+    "thread_id": "17969396091217864",
+    "reposted_at": [
+      "2026-12-15T04:41:24+0000"
+    ],
+    "reposted_ids": [
+      "18133522885865939"
+    ]
   },
   {
     "kind": "tip",
@@ -1599,7 +1605,10 @@
     "reply_link": "https://g-monotukun.github.io/claude-affiliate/articles/ai-writing-tools.html",
     "reply_text": "AIで記事を書くときの注意点はこっち",
     "posted_at": "2026-12-14T23:41:04+0000",
-    "thread_id": "18447234799180201"
+    "thread_id": "18447234799180201",
+    "replied_at": [
+      "2026-12-15T04:41:09+0000"
+    ]
   },
   {
     "kind": "tip",
