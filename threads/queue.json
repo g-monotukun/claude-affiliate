@@ -257,7 +257,13 @@
       4
     ],
     "kind": "promo",
-    "reply_text": "最初に決めるのはサーバーとドメインの2つだけ。初心者向けの選び方をまとめてます"
+    "reply_text": "最初に決めるのはサーバーとドメインの2つだけ。初心者向けの選び方をまとめてます",
+    "posted_at": "2026-12-16T04:41:16+0000",
+    "thread_id": "17936792532427032",
+    "link_in_reply": true,
+    "replied_at": [
+      "2026-12-16T04:41:38+0000"
+    ]
   },
   {
     "site": "仕事と副業のツール比較ラボ",
@@ -1903,7 +1909,10 @@
     "reply_link": "https://g-monotukun.github.io/claude-affiliate/articles/ai-writing-tools.html",
     "reply_text": "AIに文章を頼むときのコツはここにまとめてる",
     "posted_at": "2026-12-15T23:41:09+0000",
-    "thread_id": "18185250961432479"
+    "thread_id": "18185250961432479",
+    "replied_at": [
+      "2026-12-16T04:41:00+0000"
+    ]
   },
   {
     "kind": "tip",
