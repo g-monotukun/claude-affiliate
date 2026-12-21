@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T08:42:14.694467+09:00",
+  "fetched_at": "2026-12-21T16:26:26.142333+09:00",
   "account": {
     "followers_count": 7
   },
@@ -1284,9 +1284,9 @@
       "kind": "tip",
       "theme": "mens",
       "text": "冬の肌荒れ、原因は乾燥かもしれません。",
-      "views": 0,
+      "views": 15,
       "likes": 0,
-      "replies": 0,
+      "replies": 1,
       "reposts": 0,
       "quotes": 0,
       "shares": 0
@@ -1890,6 +1890,19 @@
       "shares": 0
     },
     {
+      "id": "17890676439504760",
+      "posted_at": "2026-12-21T04:41:27+0000",
+      "kind": "question",
+      "theme": "parents",
+      "text": "実家に帰ったとき、親が本当に困ってないか気になるよね",
+      "views": 128,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0
+    },
+    {
       "id": "18123563135069515",
       "posted_at": "2026-11-24T04:41:42+0000",
       "kind": "question",
@@ -2246,7 +2259,7 @@
       "kind": "promo",
       "theme": "mens",
       "text": "ヒゲ脱毛、気になってるけど高いコースを契約するのが怖くない？",
-      "views": 82,
+      "views": 87,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
